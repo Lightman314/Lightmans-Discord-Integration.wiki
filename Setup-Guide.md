@@ -15,7 +15,7 @@ First you'll need to create your discord bot on discords developer portal. There
 
 ## Step 3: Setting up the minecraft config
 * Lightman's Discord Integration uses forge's config system to generate & read the config file, so you will need to launch the server at least once with this mod installed in order to generate a blank config file.
-* Once the config file has been generated it can be found in _world_/serverconfig/lightmansconsole-server.toml
+* Once the config file has been generated it can be found in _world_/serverconfig/lightmansdiscord-server.toml
 * The first and most important input you need to define for the config is the 'token' input. This is where you put the token of the bot you created in steps 1 & 2, which can be found on the Bot tab of your application right underneath it's username. Simply copy that token and replace the <EMPTY> text with your bots token.
 
 ### Setting up the Server Chat channel
