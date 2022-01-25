@@ -29,3 +29,6 @@ Account linking is enabled automatically, and the commands can be run on any tex
 
 ### Setting up the Bot's Activity
 While the server is up, the bot can customize it's displayed activity so show how many players are online, or other such information. The type of activity and the activity text can be customized within the lightmansdiscord_messages.txt file in your config folder, and activity modification can be disabled by setting the activityType to DISABLED should you be changing the bots activity elsewhere, or simply not wish to use the feature.
+
+### Customizing the Bot's Messages
+You can customize most messages sent by the bot by editing entries in the "lightmansdiscord_messages.txt" file that will be generated in your config folder (not the serverconfig folder). Nearly all messages sent, can be customized in some manner, however not all were able to be included due to technical limits (such as search results from the currency search command, etc.).
