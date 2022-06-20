@@ -9,7 +9,7 @@ First you'll need to create your discord bot on discords developer portal. There
 * On your new application go to the "Bot" tab and click the "Add Bot" button. This will create the bot through which the mod will be interacting with your discord server.
 
 ## Step 2: Setting up the bot's permissions
-* First and most important, due to how the bot will need a permanently available list of discord server members at all times to run commands for linked accounts, you **ABSOLUTELY MUST** turn on the **Presence Intent** and **Server Members Intent** options that can be found on the bot tab. Failing to do so will cause an error when the JDA boots up.
+* First and most important, due to how the bot will need a permanently available list of discord server members at all times to run commands for linked accounts, you **ABSOLUTELY MUST** turn on the **Presence Intent**, **Server Members Intent**, and **Message Content Intent** options that can be found on the bot tab. Failing to do so will cause an error when the JDA boots up.
 * Now that that's taken care of you can add the bot to your server via the OAuth2 tab of your discord application. Go to the bottom to the OAuth2 URL Generator, and select the "bot" scope. Then below select the permissions you wish to give the bot. (At this point I don't have an exhaustive list of what permissions are required, so if you feel safe just select "Administrator" to give the bot admin privileges. This mod is open-source, I promise I didn't hide anything sus in there :P)
 * Once you've generated the URL with the right permissions, just copy/paste that url into a new tab in your browser and you can select which server to add the bot to. Once you've added it to your discord server, you should be good to go.
 
