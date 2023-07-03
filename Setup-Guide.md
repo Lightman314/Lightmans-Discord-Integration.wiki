@@ -1,6 +1,6 @@
 ## Setup Guide
 ### Notes
-Lightman's Discord Integration is a server only mod, and should not be installed on a client or single-player world. Lightman's Discord should be compatible with most if not all other mods as it merely listens to events and runs commands in the most vanilla method I could find.
+Lightman's Discord Integration is a server only mod, and while it can be installed on a client it will not do anything (even for single-player worlds that are published to LAN, etc.). Lightman's Discord should be compatible with most if not all other mods as it merely listens to events and runs commands in the most vanilla method I could find.
 
 ## Step 1: Creating the Discord Bot on Discord
 First you'll need to create your discord bot on discords developer portal. There are many other tutorials for this, but I'll do my best to guide you through the process.
